@@ -5,9 +5,9 @@ permalink: /agent-chat/eula.html
 
 # Agent Chat end-user license agreement
 
-**Review draft · November 28, 2026 · No effective date**
+**Effective November 28, 2026**
 
-This agreement covers access to Agent Chat on Lucas Family Hub and use of its optional computer helper. Andrew Lucas operates the service. Under this proposed agreement, the following terms would apply to invited users who accept them.
+This agreement covers access to Agent Chat on Lucas Family Hub and use of its optional computer helper. Andrew Lucas operates the service. These terms apply when you accept this agreement and use the service.
 
 ## Your permission to use Agent Chat
 

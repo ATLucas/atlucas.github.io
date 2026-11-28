@@ -5,7 +5,7 @@ permalink: /agent-chat/privacy.html
 
 # Agent Chat privacy policy
 
-**Review draft · November 28, 2026 · No effective date**
+**Effective November 28, 2026**
 
 Agent Chat is a private service on Lucas Family Hub. Andrew Lucas operates it for invited users. This policy describes what happens when you sign in, connect an account, or ask an agent to do something for you.
 
